@@ -1,0 +1,1225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Suresh Interiors | Mobile Gallery</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Loading Spinner -->
+    <div class="loading-spinner" id="loadingSpinner">
+        <div class="spinner"></div>
+    </div>
+
+    <!-- Mobile Header -->
+    <header class="mobile-header">
+        <div class="container header-content">
+            <a href="#" class="mobile-logo">
+                <i class="fas fa-couch"></i>
+                Suresh<span>Interiors</span>
+            </a>
+            
+            <button class="hamburger-btn" id="hamburgerBtn">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+        
+        <nav class="mobile-nav" id="mobileNav">
+            <ul>
+                <li><a href="#home" class="active"><i class="fas fa-home"></i> Home</a></li>
+                <li><a href="#gallery"><i class="fas fa-images"></i> Gallery</a></li>
+                <li><a href="#services"><i class="fas fa-palette"></i> Services</a></li>
+                <li><a href="#contact"><i class="fas fa-phone"></i> Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+<!-- Video Background -->
+<video autoplay muted loop playsinline id="bgVideo" class="hero-video-bg">
+    <source src="https://ik.imagekit.io/sureshinterior/SureshInterior/700_F_277267481_SbYPrlrIw1NZVfVhp4EeRf3OW3Ctlgs4_ST.mp4">
+</video>
+
+<section class="mobile-hero" id="home">
+    <!-- Video Background -->
+    <div class="hero-video-container">
+        <video class="hero-video-bg" autoplay muted loop playsinline preload="metadata">
+            <!-- Multiple video formats for browser compatibility -->
+            <source src="./videos/hero-background.mp4" type="video/mp4">
+            <source src="./videos/hero-background.webm" type="video/webm">
+            <!-- Fallback image if video doesn't load -->
+            <img src="./images/video-fallback.jpg" alt="Interior Design Background" class="video-fallback">
+        </video>
+        <div class="video-controls">
+            <button class="mute-btn" aria-label="Toggle mute">
+                <i class="volume-icon">🔊</i>
+            </button>
+            <button class="pause-btn" aria-label="Pause video">
+                <i class="pause-icon">⏸️</i>
+            </button>
+        </div>
+    </div>
+    
+    <div class="container">
+        <div class="hero-header">
+            <div class="hero-logo-container">
+                <div class="hero-logo-circle">
+                    <img src="./images/WhatsApp Image 2026-01-06 at 5.09.16 PM.jpeg" 
+                         alt="Suresh Interiors Logo" 
+                         class="hero-logo-image"
+                         onerror="this.style.display='none'; this.parentElement.innerHTML='<div class=\'logo-text\'>SI</div>';">
+                </div>
+                <div class="hero-brand">
+                    <h1 class="hero-brand-name">Suresh</h1>
+                    <h1 class="hero-brand-subname">Interiors</h1>
+                </div>
+            </div>
+        </div>
+        <h1 class="hero-title">PERSONALIZED DESIGN, PERFECT EXECUTION</h1>
+        <p class="hero-subtitle">Explore beautiful interior designs that transform spaces into dream homes</p>
+        
+        <!-- Optional: Add a CTA button -->
+        <a href="#gallery" class="hero-cta">
+            <span>View Gallery</span>
+            <i class="arrow-icon">→</i>
+        </a>
+    </div>
+    
+    <!-- Background Overlay -->
+    <div class="hero-bg-overlay"></div>
+    
+    <!-- Video Loading Spinner -->
+    <div class="video-loading">
+        <div class="spinner"></div>
+    </div>
+</section>
+
+    <!-- Gallery Categories -->
+    <div class="category-tabs">
+        <div class="container">
+            <div class="tabs-scroll" id="tabsScroll">
+                <!-- Tabs will be loaded via JavaScript -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Gallery Grid -->
+    <section class="mobile-gallery" id="gallery">
+        <div class="container">
+            <div class="gallery-grid" id="galleryGrid">
+                <!-- Gallery items will be loaded via JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Services -->
+    <section class="mobile-services" id="services">
+        <div class="container">
+            <h2 style="text-align: center; font-size: 1.8rem; margin-bottom: 30px; font-family: 'Poppins', sans-serif;">Our Services</h2>
+            <div class="services-grid" id="servicesGrid">
+                <!-- Services will be loaded via JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="mobile-contact" id="contact">
+    <div class="container">
+        <h2 style="text-align: center; font-size: 1.8rem; margin-bottom: 30px; font-family: 'Poppins', sans-serif;">
+            Contact Us
+        </h2>
+        
+        <div class="contact-card" style="background: var(--white); border-radius: var(--radius); padding: 25px; box-shadow: 0 5px 20px rgba(0,0,0,0.08); margin-bottom: 25px;">
+            <div style="display: flex; align-items: center; gap: 15px; margin-bottom: 20px;">
+                <div style="width: 50px; height: 50px; background: var(--secondary); border-radius: 50%; display: flex; align-items: center; justify-content: center;">
+                    <i class="fas fa-building" style="color: var(--white); font-size: 1.2rem;"></i>
+                </div>
+                <div>
+                    <h3 style="font-family: 'Poppins', sans-serif; color: var(--primary); margin-bottom: 5px; font-size: 1.4rem;">
+                        SureshInterior
+                    </h3>
+                    <p style="color: var(--gray); font-size: 0.9rem;">Professional Interior Design Services</p>
+                </div>
+            </div>
+            
+            <div style="display: grid; gap: 15px;">
+                <!-- Phone Numbers -->
+                <div class="contact-item" style="display: flex; align-items: center; gap: 15px; padding: 12px; background: var(--light); border-radius: var(--radius);">
+                    <div style="width: 40px; height: 40px; background: var(--secondary); border-radius: 50%; display: flex; align-items: center; justify-content: center;">
+                        <i class="fas fa-phone" style="color: var(--white);"></i>
+                    </div>
+                    <div>
+                        <p style="font-weight: 600; color: var(--primary); margin-bottom: 5px;">Call Us</p>
+                        <div style="display: flex; flex-direction: column; gap: 5px;">
+                            <a href="tel:7606858244" style="color: var(--accent); text-decoration: none; display: flex; align-items: center; gap: 8px;">
+                                <i class="fas fa-mobile-alt" style="font-size: 0.9rem;"></i>
+                                7606858244
+                            </a>
+                            <a href="tel:9114687366" style="color: var(--accent); text-decoration: none; display: flex; align-items: center; gap: 8px;">
+                                <i class="fas fa-mobile-alt" style="font-size: 0.9rem;"></i>
+                                9114687366
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                 <div style="margin-top: 20px; text-align: center;">
+                <a href="https://wa.me/917606858244" target="_blank" style="display: inline-flex; align-items: center; justify-content: center; gap: 10px; background: #25D366; color: white; text-decoration: none; padding: 14px 25px; border-radius: 30px; font-weight: 600; font-size: 1rem; transition: all 0.3s ease; box-shadow: 0 5px 15px rgba(37, 211, 102, 0.3);">
+                    <i class="fab fa-whatsapp" style="font-size: 1.2rem;"></i>
+                    Chat on WhatsApp
+                </a>
+            </div>
+                <!-- Email -->
+                <div class="contact-item" style="display: flex; align-items: center; gap: 15px; padding: 12px; background: var(--light); border-radius: var(--radius);">
+                    <div style="width: 40px; height: 40px; background: var(--secondary); border-radius: 50%; display: flex; align-items: center; justify-content: center;">
+                        <i class="fas fa-envelope" style="color: var(--white);"></i>
+                    </div>
+                    <div>
+                        <p style="font-weight: 600; color: var(--primary); margin-bottom: 5px;">Email Us</p>
+                        <a href="mailto:anilkumarsethi100@gmail.com" style="color: var(--accent); text-decoration: none; word-break: break-all;">
+                            anilkumarsethi100@gmail.com
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- Social Media -->
+                <div class="contact-item" style="padding: 12px; background: var(--light); border-radius: var(--radius);">
+                    <div style="display: flex; align-items: center; gap: 15px; margin-bottom: 12px;">
+                        <div style="width: 40px; height: 40px; background: var(--secondary); border-radius: 50%; display: flex; align-items: center; justify-content: center;">
+                            <i class="fas fa-share-alt" style="color: var(--white);"></i>
+                        </div>
+                        <div>
+                            <p style="font-weight: 600; color: var(--primary);">Connect With Us</p>
+                        </div>
+                    </div>
+                    <div style="display: flex; gap: 15px; justify-content: center;">
+                        <a href="#" class="social-link" style="width: 45px; height: 45px; background: var(--white); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: #4267B2; text-decoration: none; font-size: 1.2rem; box-shadow: 0 3px 10px rgba(0,0,0,0.1); transition: var(--transition);">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="#" class="social-link" style="width: 45px; height: 45px; background: var(--white); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: #E1306C; text-decoration: none; font-size: 1.2rem; box-shadow: 0 3px 10px rgba(0,0,0,0.1); transition: var(--transition);">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="#" class="social-link" style="width: 45px; height: 45px; background: var(--white); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: #1DA1F2; text-decoration: none; font-size: 1.2rem; box-shadow: 0 3px 10px rgba(0,0,0,0.1); transition: var(--transition);">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                        <a href="#" class="social-link" style="width: 45px; height: 45px; background: var(--white); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: #0A66C2; text-decoration: none; font-size: 1.2rem; box-shadow: 0 3px 10px rgba(0,0,0,0.1); transition: var(--transition);">
+                            <i class="fab fa-linkedin-in"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Contact Form (Optional - You can keep or remove) -->
+        <form class="contact-form" id="contactForm" >
+           
+        </form>
+    </div>
+</section>
+    <!-- Mobile Bottom Navigation -->
+    <nav class="bottom-nav">
+        <a href="#home" class="nav-item active">
+            <i class="fas fa-home nav-icon"></i>
+            <span class="nav-label">Home</span>
+        </a>
+        <a href="#gallery" class="nav-item">
+            <i class="fas fa-images nav-icon"></i>
+            <span class="nav-label">Gallery</span>
+        </a>
+        <a href="#services" class="nav-item">
+            <i class="fas fa-palette nav-icon"></i>
+            <span class="nav-label">Services</span>
+        </a>
+        <a href="#contact" class="nav-item">
+            <i class="fas fa-phone nav-icon"></i>
+            <span class="nav-label">Contact</span>
+        </a>
+    </nav>
+
+    <!-- Mobile Fullscreen Viewer -->
+    <div class="mobile-viewer" id="mobileViewer">
+        <div class="viewer-header">
+            <div class="viewer-counter" id="viewerCounter">1 / 1</div>
+            <button class="viewer-close" id="viewerClose">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+        
+        <div class="viewer-content">
+            <div class="viewer-slides" id="viewerSlides">
+                <!-- Slides will be added via JavaScript -->
+            </div>
+            
+            <div class="swipe-hint" id="swipeHint">
+                <i class="fas fa-arrow-left"></i>
+                <span>Swipe to navigate</span>
+                <i class="fas fa-arrow-right"></i>
+            </div>
+        </div>
+        
+        <div class="viewer-footer">
+            <div class="viewer-category" id="viewerCategory">KITCHEN</div>
+            <h3 class="viewer-title" id="viewerTitle">Kitchen Design</h3>
+            <p class="viewer-desc" id="viewerDesc">Beautiful kitchen design for modern homes</p>
+            <div class="viewer-nav" id="viewerNav">
+                <!-- Navigation dots will be added via JavaScript -->
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Mobile Menu Toggle
+        const hamburgerBtn = document.getElementById('hamburgerBtn');
+        const mobileNav = document.getElementById('mobileNav');
+        
+        hamburgerBtn.addEventListener('click', () => {
+            mobileNav.classList.toggle('active');
+            hamburgerBtn.innerHTML = mobileNav.classList.contains('active') 
+                ? '<i class="fas fa-times"></i>' 
+                : '<i class="fas fa-bars"></i>';
+        });
+        
+        // Close menu when clicking outside
+        document.addEventListener('click', (e) => {
+            if (!hamburgerBtn.contains(e.target) && !mobileNav.contains(e.target)) {
+                mobileNav.classList.remove('active');
+                hamburgerBtn.innerHTML = '<i class="fas fa-bars"></i>';
+            }
+        });
+
+        // Sample images for demonstration - using placeholder URLs
+        // In a real implementation, you would use your actual image URLs
+              // Your actual ImageKit URLs organized by category
+        const categorizedImages = {
+            'kitchen': [
+               'https://ik.imagekit.io/sureshinterior/SureshInterior/Kitchen/19.jpeg?updatedAt=1767701014237',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/Kitchen/1%20(2)%20-%20Copy%20-%20Copy.jpeg?updatedAt=1767701014232',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/Kitchen/21.jpeg?updatedAt=1767701014253',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/Kitchen/1%20(2)%20-%20Copy.jpeg?updatedAt=1767701014246',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/Kitchen/1%20(8).jpeg?updatedAt=1767701014186',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/Kitchen/1%20(2).jpeg?updatedAt=1767701014239',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/Kitchen/WhatsApp%20Image%202026-01-06%20at%205.10.56%20PM%20(2).jpeg?updatedAt=1767701014157',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/Kitchen/1%20(7).jpeg?updatedAt=1767701014097',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/Kitchen/1%20(11).jpeg?updatedAt=1767701014092',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/Kitchen/1%20(4).jpeg?updatedAt=1767701014139',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/Kitchen/10.jpeg?updatedAt=1767701014085',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/Kitchen/20.jpeg?updatedAt=1767701014063',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/Kitchen/17.jpeg?updatedAt=1767701013987',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/Kitchen/1%20(1)%20-%20Copy.jpeg?updatedAt=1767701013993',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/Kitchen/1%20(3)%20-%20Copy.jpeg?updatedAt=1767701013967',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/Kitchen/1%20(9).jpeg?updatedAt=1767701013850',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/Kitchen/1%20(6).jpeg?updatedAt=1767701013840',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/Kitchen/1%20(5).jpeg?updatedAt=1767701013834',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/Kitchen/11.jpeg?updatedAt=1767701013804',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/Kitchen/14.jpeg?updatedAt=1767701013665',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/Kitchen/1%20(3)%20-%20Copy%20-%20Copy.jpeg?updatedAt=1767701013656',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/Kitchen/5.jpeg?updatedAt=1767701013606',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/Kitchen/2.jpeg?updatedAt=1767701013616',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/Kitchen/1%20(12).jpeg?updatedAt=1767701013594',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/Kitchen/9.jpeg?updatedAt=1767701013530',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/Kitchen/1.jpg?updatedAt=1767701013474',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/Kitchen/8.jpeg?updatedAt=1767701013420',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/Kitchen/1%20(10).jpeg?updatedAt=1767701013444',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/Kitchen/13.jpeg?updatedAt=1767701013366',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/Kitchen/6.jpeg?updatedAt=1767701013362',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/Kitchen/16.jpeg?updatedAt=1767701013182',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/Kitchen/3.jpeg?updatedAt=1767701013088',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/Kitchen/7.jpeg?updatedAt=1767701012981',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/Kitchen/18.jpeg?updatedAt=1767701012724',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/Kitchen/4.jpeg?updatedAt=1767701012745',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/Kitchen/15.jpeg?updatedAt=1767701012679',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/Kitchen/1%20(3).jpeg?updatedAt=1767701011589',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/Kitchen/1%20(1)%20-%20Copy%20-%20Copy.jpeg?updatedAt=1767701011259',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/Kitchen/1%20(1).jpeg?updatedAt=1767701011238',
+            ],
+            'bedroom': [
+                'https://ik.imagekit.io/sureshinterior/SureshInterior/Bedrooms/50.jpeg?updatedAt=1767704876323',
+                'https://ik.imagekit.io/sureshinterior/SureshInterior/Bedrooms/9.jpg?updatedAt=1767704876204',
+                'https://ik.imagekit.io/sureshinterior/SureshInterior/Bedrooms/49.jpeg?updatedAt=1767704876166',
+                'https://ik.imagekit.io/sureshinterior/SureshInterior/Bedrooms/6.jpg?updatedAt=1767704876179',
+                'https://ik.imagekit.io/sureshinterior/SureshInterior/Bedrooms/24.jpg?updatedAt=1767704876186',
+                'https://ik.imagekit.io/sureshinterior/SureshInterior/Bedrooms/52.jpeg?updatedAt=1767704876198',
+                'https://ik.imagekit.io/sureshinterior/SureshInterior/Bedrooms/3.jpg?updatedAt=1767704876171',
+                'https://ik.imagekit.io/sureshinterior/SureshInterior/Bedrooms/45.jpeg?updatedAt=1767704876209',
+                'https://ik.imagekit.io/sureshinterior/SureshInterior/Bedrooms/30.jpeg?updatedAt=1767704876100',
+                'https://ik.imagekit.io/sureshinterior/SureshInterior/Bedrooms/47.jpeg?updatedAt=1767704876314',
+                'https://ik.imagekit.io/sureshinterior/SureshInterior/Bedrooms/51.jpeg?updatedAt=1767704876015',
+                'https://ik.imagekit.io/sureshinterior/SureshInterior/Bedrooms/20.jpg?updatedAt=1767704876163',
+                'https://ik.imagekit.io/sureshinterior/SureshInterior/Bedrooms/38.jpeg?updatedAt=1767704876159',
+                'https://ik.imagekit.io/sureshinterior/SureshInterior/Bedrooms/7.jpg?updatedAt=1767704876283',
+                'https://ik.imagekit.io/sureshinterior/SureshInterior/Bedrooms/17.jpg?updatedAt=1767704876146',
+                'https://ik.imagekit.io/sureshinterior/SureshInterior/Bedrooms/37.jpeg?updatedAt=1767704876005',
+                'https://ik.imagekit.io/sureshinterior/SureshInterior/Bedrooms/5.jpg?updatedAt=1767704876153',
+                'https://ik.imagekit.io/sureshinterior/SureshInterior/Bedrooms/28.jpeg?updatedAt=1767704876154',
+                'https://ik.imagekit.io/sureshinterior/SureshInterior/Bedrooms/33.jpeg?updatedAt=1767704876298',
+                'https://ik.imagekit.io/sureshinterior/SureshInterior/Bedrooms/4.jpg?updatedAt=1767704876035',
+                'https://ik.imagekit.io/sureshinterior/SureshInterior/Bedrooms/11.jpg?updatedAt=1767704876179',
+                'https://ik.imagekit.io/sureshinterior/SureshInterior/Bedrooms/21.jpg?updatedAt=1767704876189',
+                'https://ik.imagekit.io/sureshinterior/SureshInterior/Bedrooms/19.jpg?updatedAt=1767704876306',
+                'https://ik.imagekit.io/sureshinterior/SureshInterior/Bedrooms/59.jpeg?updatedAt=1767704875998',
+                'https://ik.imagekit.io/sureshinterior/SureshInterior/Bedrooms/34.jpeg?updatedAt=1767704876147',
+                'https://ik.imagekit.io/sureshinterior/SureshInterior/Bedrooms/44.jpeg?updatedAt=1767704876028',
+                'https://ik.imagekit.io/sureshinterior/SureshInterior/Bedrooms/23.jpg?updatedAt=1767704876291',
+                'https://ik.imagekit.io/sureshinterior/SureshInterior/Bedrooms/46.jpeg?updatedAt=1767704876135',
+                'https://ik.imagekit.io/sureshinterior/SureshInterior/Bedrooms/15.jpg?updatedAt=1767704876051',
+                'https://ik.imagekit.io/sureshinterior/SureshInterior/Bedrooms/13.jpg?updatedAt=1767704876043',
+                'https://ik.imagekit.io/sureshinterior/SureshInterior/Bedrooms/2.jpg?updatedAt=1767704876140',
+                'https://ik.imagekit.io/sureshinterior/SureshInterior/Bedrooms/14.jpg?updatedAt=1767704876273',
+                'https://ik.imagekit.io/sureshinterior/SureshInterior/Bedrooms/54.jpeg?updatedAt=1767704875991',
+                'https://ik.imagekit.io/sureshinterior/SureshInterior/Bedrooms/8.jpg?updatedAt=1767704876001',
+                'https://ik.imagekit.io/sureshinterior/SureshInterior/Bedrooms/31.jpeg?updatedAt=1767704875962',
+                'https://ik.imagekit.io/sureshinterior/SureshInterior/Bedrooms/10.jpg?updatedAt=1767704875958',
+                'https://ik.imagekit.io/sureshinterior/SureshInterior/Bedrooms/48.jpeg?updatedAt=1767704875966',
+                'https://ik.imagekit.io/sureshinterior/SureshInterior/Bedrooms/29.jpeg?updatedAt=1767704876007',
+                'https://ik.imagekit.io/sureshinterior/SureshInterior/Bedrooms/25.jpg?updatedAt=1767704876128',
+                'https://ik.imagekit.io/sureshinterior/SureshInterior/Bedrooms/53.jpeg?updatedAt=1767704876171',
+                'https://ik.imagekit.io/sureshinterior/SureshInterior/Bedrooms/26.jpg?updatedAt=1767704875993',
+                'https://ik.imagekit.io/sureshinterior/SureshInterior/Bedrooms/39.jpeg?updatedAt=1767704875940',
+                'https://ik.imagekit.io/sureshinterior/SureshInterior/Bedrooms/36.jpeg?updatedAt=1767704875950',
+                'https://ik.imagekit.io/sureshinterior/SureshInterior/Bedrooms/40.jpeg?updatedAt=1767704876117',
+                'https://ik.imagekit.io/sureshinterior/SureshInterior/Bedrooms/42.jpeg?updatedAt=1767704875916',
+                'https://ik.imagekit.io/sureshinterior/SureshInterior/Bedrooms/16.jpg?updatedAt=1767704875922',
+                'https://ik.imagekit.io/sureshinterior/SureshInterior/Bedrooms/27.jpg?updatedAt=1767704875875',
+                'https://ik.imagekit.io/sureshinterior/SureshInterior/Bedrooms/32.jpeg?updatedAt=1767704875848',
+                'https://ik.imagekit.io/sureshinterior/SureshInterior/Bedrooms/18.jpg?updatedAt=1767704875916',
+                'https://ik.imagekit.io/sureshinterior/SureshInterior/Bedrooms/22.jpg?updatedAt=1767704875826',
+                'https://ik.imagekit.io/sureshinterior/SureshInterior/Bedrooms/1.jpg?updatedAt=1767704875523'
+            ],
+            // For now, I'll keep the placeholder images for other categories
+            // You can add more images to these categories later
+            'interior': [
+               'https://ik.imagekit.io/sureshinterior/SureshInterior/INTERIOR/WhatsApp%20Image%202026-01-06%20at%205.10.58%20PM.jpeg?updatedAt=1767708734385',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/INTERIOR/WhatsApp%20Image%202026-01-06%20at%205.11.04%20PM%20(2).jpeg?updatedAt=1767708734386',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/INTERIOR/20394-FAN1-169.jpg?updatedAt=1767708734392',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/INTERIOR/20394-FAN1-39.jpg?updatedAt=1767708734393',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/INTERIOR/20394-FAN1-76.jpg?updatedAt=1767708734396',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/INTERIOR/20394-FAN1-109.jpg?updatedAt=1767708734374',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/INTERIOR/20394-FAN1-54.jpg?updatedAt=1767708734373',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/INTERIOR/3.jpg?updatedAt=1767708734372',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/INTERIOR/20394-FAN1-73.jpg?updatedAt=1767708734371',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/INTERIOR/20394-FAN1-57.jpg?updatedAt=1767708734365',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/INTERIOR/WhatsApp%20Image%202026-01-06%20at%205.11.03%20PM%20(1).jpeg?updatedAt=1767708734369',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/INTERIOR/20394-FAN1-70.jpg?updatedAt=1767708734361',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/INTERIOR/WhatsApp%20Image%202026-01-06%20at%205.11.03%20PM.jpeg?updatedAt=1767708734360',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/INTERIOR/20394-FAN1-49%20(1).jpg?updatedAt=1767708734359',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/INTERIOR/WhatsApp%20Image%202026-01-06%20at%205.11.03%20PM%20(2).jpeg?updatedAt=1767708734358',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/INTERIOR/20394-FAN1-55.jpg?updatedAt=1767708734353',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/INTERIOR/20394-FAN1-69.jpg?updatedAt=1767708734350',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/INTERIOR/20394-FAN1-66.jpg?updatedAt=1767708734345',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/INTERIOR/20394-FAN1-77.jpg?updatedAt=1767708734338',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/INTERIOR/20394-FAN1-97.jpg?updatedAt=1767708734337',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/INTERIOR/WhatsApp%20Image%202026-01-06%20at%205.10.59%20PM.jpeg?updatedAt=1767708734339',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/INTERIOR/20394-FAN1-106.jpg?updatedAt=1767708734325',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/INTERIOR/20394-FAN1-8.jpg?updatedAt=1767708734326',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/INTERIOR/20394-FAN1-65.jpg?updatedAt=1767708734302',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/INTERIOR/WhatsApp%20Image%202026-01-06%20at%205.11.04%20PM%20(1).jpeg?updatedAt=1767708734294',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/INTERIOR/20394-FAN1-58.jpg?updatedAt=1767708734292',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/INTERIOR/20394-FAN1-75.jpg?updatedAt=1767708734288',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/INTERIOR/20394-FAN1-74%20(1).jpg?updatedAt=1767708734286',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/INTERIOR/20394-FAN1-68.jpg?updatedAt=1767708734283',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/INTERIOR/WhatsApp%20Image%202026-01-06%20at%205.11.04%20PM.jpeg?updatedAt=1767708734272',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/INTERIOR/WhatsApp%20Image%202026-01-06%20at%205.10.59%20PM%20(1).jpeg?updatedAt=1767708734260',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/INTERIOR/20394-FAN1-64.jpg?updatedAt=1767708734255',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/INTERIOR/20394-FAN1-5.jpg?updatedAt=1767708734250',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/INTERIOR/20394-FAN1-153.jpg?updatedAt=1767708734248',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/INTERIOR/20394-FAN1-62.jpg?updatedAt=1767708734244',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/INTERIOR/20394-FAN1-194.jpg?updatedAt=1767708734240',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/INTERIOR/20394-FAN1-33.jpg?updatedAt=1767708734233',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/INTERIOR/20394-FAN1-197.jpg?updatedAt=1767708734181',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/INTERIOR/20394-FAN1-71.jpg?updatedAt=1767708734180',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/INTERIOR/20394-FAN1-6.jpg?updatedAt=1767708734179',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/INTERIOR/20394-FAN1-182.jpg?updatedAt=1767708734175',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/INTERIOR/20394-FAN1-52.jpg?updatedAt=1767708734177',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/INTERIOR/20394-FAN1-63.jpg?updatedAt=1767708734164',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/INTERIOR/20394-FAN1-152.jpg?updatedAt=1767708734161',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/INTERIOR/20394-FAN1-121.jpg?updatedAt=1767708734172',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/INTERIOR/20394-FAN1-127.jpg?updatedAt=1767708734174',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/INTERIOR/20394-FAN1-69%20(1).jpg?updatedAt=1767708734176',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/INTERIOR/20394-FAN1-192.jpg?updatedAt=1767708734168',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/INTERIOR/1.jpg?updatedAt=1767708734166',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/INTERIOR/20394-FAN1-151.jpg?updatedAt=1767708734142',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/INTERIOR/2.jpg?updatedAt=1767708734143',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/INTERIOR/20394-FAN1-122.jpg?updatedAt=1767708734160',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/INTERIOR/20394-FAN1-198.jpg?updatedAt=1767708734138',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/INTERIOR/20394-FAN1-61.jpg?updatedAt=1767708734137',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/INTERIOR/20394-FAN1-70%20(1).jpg?updatedAt=1767708734134',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/INTERIOR/20394-FAN1-89.jpg?updatedAt=1767708734133',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/INTERIOR/20394-FAN1-178.jpg?updatedAt=1767708734132',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/INTERIOR/20394-FAN1-132.jpg?updatedAt=1767708734131',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/INTERIOR/20394-FAN1-92.jpg?updatedAt=1767708734128',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/INTERIOR/20394-FAN1-88.jpg?updatedAt=1767708734124',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/INTERIOR/20394-FAN1-56.jpg?updatedAt=1767708734123',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/INTERIOR/20394-FAN1-179.jpg?updatedAt=1767708734127',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/INTERIOR/20394-FAN1-155.jpg?updatedAt=1767708734122',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/INTERIOR/20394-FAN1-44.jpg?updatedAt=1767708734121',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/INTERIOR/20394-FAN1-74.jpg?updatedAt=1767708734120',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/INTERIOR/20394-FAN1-146.jpg?updatedAt=1767708734118',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/INTERIOR/20394-FAN1-200.jpg?updatedAt=1767708734117',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/INTERIOR/20394-FAN1-49.jpg?updatedAt=1767708734119',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/INTERIOR/20394-FAN1-126.jpg?updatedAt=1767708734115',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/INTERIOR/20394-FAN1-122%20(1).jpg?updatedAt=1767708734114',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/INTERIOR/20394-FAN1-172.jpg?updatedAt=1767708734109',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/INTERIOR/20394-FAN1-191.jpg?updatedAt=1767708734104',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/INTERIOR/20394-FAN1-149.jpg?updatedAt=1767708734101',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/INTERIOR/20394-FAN1-138.jpg?updatedAt=1767708734098',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/INTERIOR/20394-FAN1-147.jpg?updatedAt=1767708734093',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/INTERIOR/20394-FAN1-145.jpg?updatedAt=1767708734088',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/INTERIOR/20394-FAN1-37.jpg?updatedAt=1767708734078',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/INTERIOR/20394-FAN1-120.jpg?updatedAt=1767708734075',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/INTERIOR/20394-FAN1-53.jpg?updatedAt=1767708734066',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/INTERIOR/20394-FAN1-111.jpg?updatedAt=1767708734056',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/INTERIOR/20394-FAN1-175.jpg?updatedAt=1767708734053',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/INTERIOR/20394-FAN1-128.jpg?updatedAt=1767708734045',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/INTERIOR/20394-FAN1-129.jpg?updatedAt=1767708734040',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/INTERIOR/20394-FAN1-148.jpg?updatedAt=1767708734022',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/INTERIOR/20394-FAN1-139.jpg?updatedAt=1767708734001',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/INTERIOR/20394-FAN1-29.jpg?updatedAt=1767708733976',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/INTERIOR/20394-FAN1-19.jpg?updatedAt=1767708733974',
+            ],
+            'false-ceiling': [
+                'https://ik.imagekit.io/sureshinterior/SureshInterior/FALSE-CEILING/20394-WhatsApp-Image-2022-11-17-at-2.57.50-PM-1.jpeg?updatedAt=1767709860422',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/FALSE-CEILING/20394-WhatsApp-Image-2022-11-17-at-2.58.14-PM-1.jpeg?updatedAt=1767709860392',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/FALSE-CEILING/20394-WhatsApp-Image-2022-11-17-at-2.57.53-PM-1.jpeg?updatedAt=1767709860382',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/FALSE-CEILING/20394-WhatsApp-Image-2022-12-01-at-12.49.27-PM.jpeg?updatedAt=1767709860362',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/FALSE-CEILING/20394-WhatsApp-Image-2022-12-01-at-12.49.50-PM.jpeg?updatedAt=1767709860424',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/FALSE-CEILING/20394-WhatsApp-Image-2022-12-01-at-12.49.21-PM.jpeg?updatedAt=1767709860369',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/FALSE-CEILING/20394-WhatsApp-Image-2022-11-17-at-2.57.53-PM%20(1).jpeg?updatedAt=1767709860316',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/FALSE-CEILING/20394-WhatsApp-Image-2022-11-17-at-2.58.05-PM-1.jpeg?updatedAt=1767709860301',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/FALSE-CEILING/20394-WhatsApp-Image-2022-11-17-at-2.57.53-PM-1%20(1).jpeg?updatedAt=1767709860413',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/FALSE-CEILING/20394-WhatsApp-Image-2022-11-17-at-2.58.11-PM-2.jpeg?updatedAt=1767709860405',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/FALSE-CEILING/20394-WhatsApp-Image-2022-11-17-at-2.58.07-PM-2.jpeg?updatedAt=1767709860297',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/FALSE-CEILING/20394-WhatsApp-Image-2022-12-01-at-12.49.56-PM.jpeg?updatedAt=1767709860281',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/FALSE-CEILING/20394-WhatsApp-Image-2022-11-17-at-2.57.46-PM.jpeg?updatedAt=1767709860277',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/FALSE-CEILING/20394-WhatsApp-Image-2022-11-17-at-2.58.12-PM.jpeg?updatedAt=1767709860292',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/FALSE-CEILING/20394-WhatsApp-Image-2022-11-17-at-2.57.58-PM.jpeg?updatedAt=1767709860269',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/FALSE-CEILING/20394-WhatsApp-Image-2022-11-17-at-2.57.58-PM-2.jpeg?updatedAt=1767709860295',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/FALSE-CEILING/20394-WhatsApp-Image-2022-11-17-at-2.58.07-PM-1.jpeg?updatedAt=1767709860383',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/FALSE-CEILING/20394-WhatsApp-Image-2022-11-17-at-2.57.54-PM.jpeg?updatedAt=1767709860262',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/FALSE-CEILING/20394-WhatsApp-Image-2022-11-17-at-2.58.00-PM-1.jpeg?updatedAt=1767709860385',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/FALSE-CEILING/20394-WhatsApp-Image-2022-11-17-at-2.58.03-PM-1.jpeg?updatedAt=1767709860257',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/FALSE-CEILING/20394-WhatsApp-Image-2022-11-17-at-2.58.17-PM-1.jpeg?updatedAt=1767709860299',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/FALSE-CEILING/20394-WhatsApp-Image-2022-11-17-at-2.58.10-PM.jpeg?updatedAt=1767709860378',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/FALSE-CEILING/20394-WhatsApp-Image-2022-11-17-at-2.57.56-PM.jpeg?updatedAt=1767709860232',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/FALSE-CEILING/20394-WhatsApp-Image-2022-11-17-at-2.57.59-PM-1.jpeg?updatedAt=1767709860235',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/FALSE-CEILING/20394-WhatsApp-Image-2022-11-17-at-2.58.10-PM-1.jpeg?updatedAt=1767709860396',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/FALSE-CEILING/20394-WhatsApp-Image-2022-11-17-at-2.58.08-PM.jpeg?updatedAt=1767709860220',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/FALSE-CEILING/20394-WhatsApp-Image-2022-11-17-at-2.58.01-PM-2.jpeg?updatedAt=1767709860182',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/FALSE-CEILING/20394-WhatsApp-Image-2022-11-17-at-2.58.12-PM-1.jpeg?updatedAt=1767709860187',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/FALSE-CEILING/20394-WhatsApp-Image-2022-11-17-at-2.57.53-PM.jpeg?updatedAt=1767709860167',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/FALSE-CEILING/20394-WhatsApp-Image-2022-11-17-at-2.57.50-PM-1%20(1).jpeg?updatedAt=1767709859814',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/FALSE-CEILING/20394-WhatsApp-Image-2022-11-17-at-2.57.24-PM.jpeg?updatedAt=1767709859726',
+            ],
+            'commercial': [
+               'https://ik.imagekit.io/sureshinterior/SureshInterior/COMMERCIAL/20394-FAN1-108.jpg?updatedAt=1767709886489',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/COMMERCIAL/20394-FAN1-67.jpg?updatedAt=1767709886482',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/COMMERCIAL/20394-FAN1-140%20(1).jpg?updatedAt=1767709886482',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/COMMERCIAL/20394-WhatsApp-Image-2022-11-17-at-2.58.08-PM-1.jpeg?updatedAt=1767709886474',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/COMMERCIAL/20394-FAN1-112%20(1).jpg?updatedAt=1767709886463',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/COMMERCIAL/20394-WhatsApp-Image-2022-12-01-at-12.42.55-PM.jpeg?updatedAt=1767709886451',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/COMMERCIAL/20394-WhatsApp-Image-2022-11-17-at-2.57.22-PM-2.jpeg?updatedAt=1767709886422',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/COMMERCIAL/20394-FAN1-86%20(1).jpg?updatedAt=1767709886454',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/COMMERCIAL/20394-FAN1-95.jpg?updatedAt=1767709886406',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/COMMERCIAL/20394-FAN1-141.jpg?updatedAt=1767709886443',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/COMMERCIAL/20394-FAN1-79%20(1).jpg?updatedAt=1767709886437',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/COMMERCIAL/20394-FAN1-79.jpg?updatedAt=1767709886408',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/COMMERCIAL/20394-WhatsApp-Image-2022-12-01-at-1.42.48-PM%20(1).jpeg?updatedAt=1767709886404',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/COMMERCIAL/20394-WhatsApp-Image-2022-11-17-at-2.57.29-PM-1.jpeg?updatedAt=1767709886415',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/COMMERCIAL/20394-FAN1-7%20(1).jpg?updatedAt=1767709886424',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/COMMERCIAL/20394-WhatsApp-Image-2022-11-17-at-2.57.32-PM-1.jpeg?updatedAt=1767709886341',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/COMMERCIAL/20394-FAN1-85.jpg?updatedAt=1767709886432',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/COMMERCIAL/20394-WhatsApp-Image-2022-12-01-at-1.43.06-PM-1.jpeg?updatedAt=1767709886414',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/COMMERCIAL/20394-FAN1-140.jpg?updatedAt=1767709886425',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/COMMERCIAL/20394-FAN1-99.jpg?updatedAt=1767709886416',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/COMMERCIAL/20394-WhatsApp-Image-2022-11-17-at-2.57.36-PM-2.jpeg?updatedAt=1767709886387',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/COMMERCIAL/20394-FAN1-7.jpg?updatedAt=1767709886319',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/COMMERCIAL/20394-FAN1-86.jpg?updatedAt=1767709886328',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/COMMERCIAL/20394-FAN1-112.jpg?updatedAt=1767709886345',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/COMMERCIAL/20394-FAN1-105.jpg?updatedAt=1767709886327',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/COMMERCIAL/20394-WhatsApp-Image-2022-11-17-at-2.58.05-PM.jpeg?updatedAt=1767709886406',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/COMMERCIAL/20394-FAN1-105%20(1).jpg?updatedAt=1767709886338'
+            ],
+            'living-room': [
+                'https://ik.imagekit.io/sureshinterior/SureshInterior/LIVING%20ROOM/20394-WhatsApp-Image-2022-12-01-at-12.50.16-PM.jpeg?updatedAt=1767709934297',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/LIVING%20ROOM/20394-WhatsApp-Image-2022-12-01-at-12.50.44-PM.jpeg?updatedAt=1767709934209',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/LIVING%20ROOM/20394-WhatsApp-Image-2022-11-17-at-2.57.48-PM.jpeg?updatedAt=1767709934044',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/LIVING%20ROOM/20394-WhatsApp-Image-2022-12-01-at-1.42.58-PM.jpeg?updatedAt=1767709934004',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/LIVING%20ROOM/20394-WhatsApp-Image-2022-12-01-at-12.49.23-PM.jpeg?updatedAt=1767709933936',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/LIVING%20ROOM/20394-WhatsApp-Image-2022-12-01-at-12.50.22-PM.jpeg?updatedAt=1767709933901',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/LIVING%20ROOM/20394-WhatsApp-Image-2022-11-17-at-2.57.49-PM.jpeg?updatedAt=1767709933764',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/LIVING%20ROOM/20394-WhatsApp-Image-2022-12-01-at-1.43.06-PM.jpeg?updatedAt=1767709933767',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/LIVING%20ROOM/20394-WhatsApp-Image-2022-12-01-at-12.46.05-PM.jpeg?updatedAt=1767709933709',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/LIVING%20ROOM/20394-WhatsApp-Image-2022-12-01-at-12.46.04-PM.jpeg?updatedAt=1767709933625',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/LIVING%20ROOM/20394-WhatsApp-Image-2022-12-01-at-12.50.27-PM.jpeg?updatedAt=1767709933608',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/LIVING%20ROOM/20394-FAN1-94.jpg?updatedAt=1767709933510',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/LIVING%20ROOM/20394-WhatsApp-Image-2022-11-17-at-2.57.22-PM%20(1).jpeg?updatedAt=1767709933455',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/LIVING%20ROOM/20394-WhatsApp-Image-2022-11-17-at-2.58.04-PM.jpeg?updatedAt=1767709933405',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/LIVING%20ROOM/20394-WhatsApp-Image-2022-12-01-at-12.42.51-PM.jpeg?updatedAt=1767709933443',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/LIVING%20ROOM/20394-WhatsApp-Image-2022-11-17-at-2.57.43-PM-2.jpeg?updatedAt=1767709933238',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/LIVING%20ROOM/20394-FAN1-137.jpg?updatedAt=1767709933078',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/LIVING%20ROOM/20394-WhatsApp-Image-2022-11-17-at-2.57.51-PM.jpeg?updatedAt=1767709933059',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/LIVING%20ROOM/20394-WhatsApp-Image-2022-11-17-at-2.58.14-PM.jpeg?updatedAt=1767709933156',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/LIVING%20ROOM/20394-FAN1-34.jpg?updatedAt=1767709932958',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/LIVING%20ROOM/20394-FAN1-193.jpg?updatedAt=1767709933131',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/LIVING%20ROOM/20394-WhatsApp-Image-2022-11-17-at-2.57.52-PM.jpeg?updatedAt=1767709932921',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/LIVING%20ROOM/20394-WhatsApp-Image-2022-11-17-at-2.58.11-PM-1.jpeg?updatedAt=1767709932916',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/LIVING%20ROOM/20394-FAN1-96.jpg?updatedAt=1767709933039',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/LIVING%20ROOM/20394-WhatsApp-Image-2022-12-01-at-12.46.06-PM.jpeg?updatedAt=1767709933016',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/LIVING%20ROOM/20394-WhatsApp-Image-2022-11-17-at-2.58.07-PM.jpeg?updatedAt=1767709933009',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/LIVING%20ROOM/20394-WhatsApp-Image-2022-11-17-at-2.57.29-PM.jpeg?updatedAt=1767709932914',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/LIVING%20ROOM/20394-FAN1-130.jpg?updatedAt=1767709932888',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/LIVING%20ROOM/20394-WhatsApp-Image-2022-11-17-at-2.58.17-PM.jpeg?updatedAt=1767709932998',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/LIVING%20ROOM/20394-FAN1-87.jpg?updatedAt=1767709932984',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/LIVING%20ROOM/20394-WhatsApp-Image-2022-12-01-at-12.50.54-PM.jpeg?updatedAt=1767709932909',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/LIVING%20ROOM/20394-WhatsApp-Image-2022-11-17-at-2.57.55-PM-1.jpeg?updatedAt=1767709933099',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/LIVING%20ROOM/20394-WhatsApp-Image-2022-12-01-at-1.42.34-PM.jpeg?updatedAt=1767709933066',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/LIVING%20ROOM/20394-WhatsApp-Image-2022-12-01-at-12.50.21-PM.jpeg?updatedAt=1767709932902',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/LIVING%20ROOM/20394-WhatsApp-Image-2022-11-17-at-2.58.01-PM-1.jpeg?updatedAt=1767709933120',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/LIVING%20ROOM/20394-WhatsApp-Image-2022-12-01-at-12.50.34-PM.jpeg?updatedAt=1767709932978',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/LIVING%20ROOM/20394-WhatsApp-Image-2022-12-01-at-12.42.53-PM.jpeg?updatedAt=1767709933001',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/LIVING%20ROOM/20394-WhatsApp-Image-2022-11-17-at-2.57.58-PM-1.jpeg?updatedAt=1767709933055',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/LIVING%20ROOM/20394-WhatsApp-Image-2022-12-01-at-1.42.53-PM.jpeg?updatedAt=1767709933107',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/LIVING%20ROOM/20394-FAN1-133.jpg?updatedAt=1767709932853',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/LIVING%20ROOM/20394-WhatsApp-Image-2022-12-01-at-1.42.33-PM.jpeg?updatedAt=1767709932837',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/LIVING%20ROOM/20394-WhatsApp-Image-2022-11-17-at-2.57.38-PM-1.jpeg?updatedAt=1767709932844',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/LIVING%20ROOM/20394-WhatsApp-Image-2022-12-01-at-12.46.05-PM-1.jpeg?updatedAt=1767709932984',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/LIVING%20ROOM/20394-WhatsApp-Image-2022-12-01-at-1.42.35-PM.jpeg?updatedAt=1767709933090',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/LIVING%20ROOM/20394-WhatsApp-Image-2022-12-01-at-12.50.33-PM-1.jpeg?updatedAt=1767709933046',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/LIVING%20ROOM/20394-FAN1-123.jpg?updatedAt=1767709932919',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/LIVING%20ROOM/20394-FAN1-83.jpg?updatedAt=1767709932895',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/LIVING%20ROOM/20394-FAN1-117.jpg?updatedAt=1767709932790',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/LIVING%20ROOM/20394-WhatsApp-Image-2022-12-01-at-12.50.14-PM.jpeg?updatedAt=1767709933074',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/LIVING%20ROOM/20394-WhatsApp-Image-2022-12-01-at-1.43.05-PM.jpeg?updatedAt=1767709932759',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/LIVING%20ROOM/20394-WhatsApp-Image-2022-11-17-at-2.58.15-PM-1.jpeg?updatedAt=1767709932812',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/LIVING%20ROOM/20394-WhatsApp-Image-2022-12-01-at-12.50.16-PM-1.jpeg?updatedAt=1767709932965',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/LIVING%20ROOM/20394-WhatsApp-Image-2022-11-17-at-2.57.22-PM.jpeg?updatedAt=1767709932881',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/LIVING%20ROOM/20394-WhatsApp-Image-2022-11-17-at-2.58.13-PM.jpeg?updatedAt=1767709933038',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/LIVING%20ROOM/20394-FAN1-84.jpg?updatedAt=1767709932807',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/LIVING%20ROOM/20394-WhatsApp-Image-2022-11-17-at-2.58.00-PM.jpeg?updatedAt=1767709932957',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/LIVING%20ROOM/20394-FAN1-98.jpg?updatedAt=1767709932736',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/LIVING%20ROOM/20394-FAN1-164.jpg?updatedAt=1767709932794',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/LIVING%20ROOM/20394-WhatsApp-Image-2022-11-17-at-2.57.31-PM.jpeg?updatedAt=1767709933023',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/LIVING%20ROOM/20394-FAN1-170.jpg?updatedAt=1767709932720',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/LIVING%20ROOM/20394-WhatsApp-Image-2022-12-01-at-1.42.35-PM-1.jpeg?updatedAt=1767709932730',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/LIVING%20ROOM/20394-FAN1-38.jpg?updatedAt=1767709932695',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/LIVING%20ROOM/20394-FAN1-134.jpg?updatedAt=1767709932693',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/LIVING%20ROOM/20394-FAN1-114.jpg?updatedAt=1767709932742',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/LIVING%20ROOM/20394-WhatsApp-Image-2022-11-17-at-2.57.47-PM-1.jpeg?updatedAt=1767709932721',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/LIVING%20ROOM/20394-WhatsApp-Image-2022-11-17-at-2.58.03-PM-2.jpeg?updatedAt=1767709933014',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/LIVING%20ROOM/20394-FAN1-154.jpg?updatedAt=1767709932993',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/LIVING%20ROOM/20394-FAN1-102.jpg?updatedAt=1767709932299',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/LIVING%20ROOM/20394-FAN1-100.jpg?updatedAt=1767709932269',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/LIVING%20ROOM/20394-FAN1-104.jpg?updatedAt=1767709932184',
+            ],
+            'tv-unit': [
+               'https://ik.imagekit.io/sureshinterior/SureshInterior/TV%20UNIT/20394-WhatsApp-Image-2022-12-01-at-12.42.52-PM.jpeg?updatedAt=1767710955870',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/TV%20UNIT/20394-WhatsApp-Image-2022-11-17-at-2.57.39-PM.jpeg?updatedAt=1767710955860',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/TV%20UNIT/20394-WhatsApp-Image-2022-12-01-at-12.50.27-PM-1.jpeg?updatedAt=1767710955881',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/TV%20UNIT/20394-WhatsApp-Image-2022-12-01-at-1.42.36-PM.jpeg?updatedAt=1767710955874',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/TV%20UNIT/20394-WhatsApp-Image-2022-11-17-at-2.57.48-PM-1.jpeg?updatedAt=1767710956046',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/TV%20UNIT/20394-WhatsApp-Image-2022-12-01-at-1.42.51-PM.jpeg?updatedAt=1767710956022',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/TV%20UNIT/20394-WhatsApp-Image-2022-12-01-at-12.46.17-PM.jpeg?updatedAt=1767710955890',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/TV%20UNIT/20394-WhatsApp-Image-2022-11-17-at-2.20.11-PM-1.jpeg?updatedAt=1767710955834',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/TV%20UNIT/20394-WhatsApp-Image-2022-11-17-at-2.57.33-PM-1.jpeg?updatedAt=1767710956010',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/TV%20UNIT/20394-WhatsApp-Image-2022-12-01-at-12.50.17-PM.jpeg?updatedAt=1767710956023',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/TV%20UNIT/20394-WhatsApp-Image-2022-12-01-at-12.50.46-PM-1.jpeg?updatedAt=1767710956008',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/TV%20UNIT/20394-WhatsApp-Image-2022-12-01-at-1.42.45-PM.jpeg?updatedAt=1767710955825',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/TV%20UNIT/20394-WhatsApp-Image-2022-11-17-at-2.20.14-PM.jpeg?updatedAt=1767710955959',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/TV%20UNIT/20394-WhatsApp-Image-2022-12-01-at-1.42.42-PM.jpeg?updatedAt=1767710955902',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/TV%20UNIT/20394-WhatsApp-Image-2022-11-17-at-2.57.45-PM-2.jpeg?updatedAt=1767710955784',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/TV%20UNIT/20394-WhatsApp-Image-2022-11-17-at-2.57.31-PM-1.jpeg?updatedAt=1767710955974',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/TV%20UNIT/20394-WhatsApp-Image-2022-12-01-at-12.47.08-PM.jpeg?updatedAt=1767710955938',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/TV%20UNIT/20394-WhatsApp-Image-2022-11-17-at-2.20.04-PM.jpeg?updatedAt=1767710955897',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/TV%20UNIT/20394-WhatsApp-Image-2022-11-17-at-2.57.43-PM-1.jpeg?updatedAt=1767710955763',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/TV%20UNIT/20394-WhatsApp-Image-2022-12-01-at-12.50.47-PM.jpeg?updatedAt=1767710955723',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/TV%20UNIT/20394-WhatsApp-Image-2022-12-01-at-1.42.56-PM.jpeg?updatedAt=1767710955983',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/TV%20UNIT/20394-WhatsApp-Image-2022-11-17-at-2.57.43-PM.jpeg?updatedAt=1767710955854',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/TV%20UNIT/20394-WhatsApp-Image-2022-12-01-at-12.50.20-PM.jpeg?updatedAt=1767710955726',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/TV%20UNIT/20394-WhatsApp-Image-2022-12-01-at-12.49.53-PM.jpeg?updatedAt=1767710955718',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/TV%20UNIT/20394-WhatsApp-Image-2022-12-01-at-12.42.48-PM.jpeg?updatedAt=1767710955684',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/TV%20UNIT/20394-WhatsApp-Image-2022-11-17-at-2.20.07-PM.jpeg?updatedAt=1767710955945',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/TV%20UNIT/20394-WhatsApp-Image-2022-11-17-at-2.58.15-PM.jpeg?updatedAt=1767710955772',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/TV%20UNIT/20394-WhatsApp-Image-2022-11-17-at-2.57.27-PM-1.jpeg?updatedAt=1767710955804',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/TV%20UNIT/20394-WhatsApp-Image-2022-11-17-at-2.58.13-PM-1.jpeg?updatedAt=1767710955835',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/TV%20UNIT/20394-WhatsApp-Image-2022-11-17-at-2.20.06-PM.jpeg?updatedAt=1767710955750',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/TV%20UNIT/20394-WhatsApp-Image-2022-12-01-at-1.42.36-PM%20(1).jpeg?updatedAt=1767710955778',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/TV%20UNIT/20394-WhatsApp-Image-2022-11-17-at-2.57.27-PM.jpeg?updatedAt=1767710955692',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/TV%20UNIT/20394-WhatsApp-Image-2022-11-17-at-2.20.12-PM.jpeg?updatedAt=1767710955790',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/TV%20UNIT/20394-WhatsApp-Image-2022-11-17-at-2.57.41-PM-1.jpeg?updatedAt=1767710955780',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/TV%20UNIT/20394-WhatsApp-Image-2022-11-17-at-2.20.16-PM-1.jpeg?updatedAt=1767710955697',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/TV%20UNIT/20394-WhatsApp-Image-2022-11-17-at-2.58.05-PM-2.jpeg?updatedAt=1767710955760',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/TV%20UNIT/20394-WhatsApp-Image-2022-11-17-at-2.57.27-PM-1%20(1).jpeg?updatedAt=1767710955753',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/TV%20UNIT/20394-WhatsApp-Image-2022-11-17-at-2.20.11-PM.jpeg?updatedAt=1767710955666',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/TV%20UNIT/20394-WhatsApp-Image-2022-11-17-at-2.57.41-PM.jpeg?updatedAt=1767710955648',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/TV%20UNIT/20394-WhatsApp-Image-2022-11-17-at-2.58.01-PM.jpeg?updatedAt=1767710955904',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/TV%20UNIT/20394-WhatsApp-Image-2022-11-17-at-2.20.15-PM-1.jpeg?updatedAt=1767710955767',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/TV%20UNIT/20394-WhatsApp-Image-2022-11-17-at-2.20.13-PM.jpeg?updatedAt=1767710955797',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/TV%20UNIT/20394-WhatsApp-Image-2022-11-17-at-2.20.14-PM-1.jpeg?updatedAt=1767710955755',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/TV%20UNIT/20394-WhatsApp-Image-2022-11-17-at-2.20.14-PM-2.jpeg?updatedAt=1767710955742',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/TV%20UNIT/20394-WhatsApp-Image-2022-11-17-at-2.20.10-PM.jpeg?updatedAt=1767710955661',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/TV%20UNIT/20394-WhatsApp-Image-2022-11-17-at-2.20.15-PM.jpeg?updatedAt=1767710955605',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/TV%20UNIT/20394-WhatsApp-Image-2022-11-17-at-2.20.06-PM-1.jpeg?updatedAt=1767710955645',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/TV%20UNIT/20394-WhatsApp-Image-2022-11-17-at-2.20.16-PM.jpeg?updatedAt=1767710955634',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/TV%20UNIT/20394-WhatsApp-Image-2022-11-17-at-2.20.13-PM-1.jpeg?updatedAt=1767710955629',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/TV%20UNIT/20394-WhatsApp-Image-2022-11-17-at-2.20.05-PM.jpeg?updatedAt=1767710955740',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/TV%20UNIT/20394-WhatsApp-Image-2022-11-17-at-2.20.05-PM-1.jpeg?updatedAt=1767710955748',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/TV%20UNIT/20394-FAN1-81.jpg?updatedAt=1767710955210'
+            ],
+            'pooja': [
+               'https://ik.imagekit.io/sureshinterior/SureshInterior/POOJA/20394-WhatsApp-Image-2022-12-01-at-1.42.49-PM-1.jpeg?updatedAt=1767710924090',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/POOJA/20394-WhatsApp-Image-2022-11-17-at-2.58.09-PM.jpeg?updatedAt=1767710924060',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/POOJA/20394-FAN1-81.jpg?updatedAt=1767710924020',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/POOJA/20394-WhatsApp-Image-2022-12-01-at-12.46.09-PM.jpeg?updatedAt=1767710924064',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/POOJA/20394-WhatsApp-Image-2022-11-17-at-2.57.44-PM.jpeg?updatedAt=1767710924039',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/POOJA/20394-WhatsApp-Image-2022-11-17-at-2.57.35-PM.jpeg?updatedAt=1767710924012',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/POOJA/20394-WhatsApp-Image-2022-12-01-at-12.50.33-PM.jpeg?updatedAt=1767710924041',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/POOJA/20394-WhatsApp-Image-2022-11-17-at-2.58.06-PM%20(1).jpeg?updatedAt=1767710924052',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/POOJA/20394-WhatsApp-Image-2022-11-17-at-2.57.57-PM-1.jpeg?updatedAt=1767710924062',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/POOJA/20394-FAN1-181.jpg?updatedAt=1767710924046',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/POOJA/20394-WhatsApp-Image-2022-11-17-at-2.57.25-PM-1.jpeg?updatedAt=1767710924070',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/POOJA/20394-WhatsApp-Image-2022-11-17-at-2.57.22-PM-1.jpeg?updatedAt=1767710924009',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/POOJA/20394-WhatsApp-Image-2022-11-17-at-2.57.46-PM-1.jpeg?updatedAt=1767710924030',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/POOJA/20394-FAN1-81%20(1).jpg?updatedAt=1767710923984',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/POOJA/20394-WhatsApp-Image-2022-11-17-at-2.58.02-PM-1.jpeg?updatedAt=1767710923979',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/POOJA/20394-WhatsApp-Image-2022-11-17-at-2.58.04-PM-1.jpeg?updatedAt=1767710923974',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/POOJA/20394-WhatsApp-Image-2022-11-17-at-2.57.32-PM.jpeg?updatedAt=1767710923963',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/POOJA/20394-WhatsApp-Image-2022-11-17-at-2.58.06-PM.jpeg?updatedAt=1767710923933',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/POOJA/20394-WhatsApp-Image-2022-11-17-at-2.57.49-PM-1.jpeg?updatedAt=1767710923928',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/POOJA/20394-FAN1-166.jpg?updatedAt=1767710923584',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/POOJA/20394-FAN1-93.jpg?updatedAt=1767710923512'
+            ],
+            'led-lights': [
+              'https://ik.imagekit.io/sureshinterior/SureshInterior/LED%20LIGHTS/20394-WhatsApp-Image-2022-12-01-at-12.46.02-PM-1.jpeg?updatedAt=1767712040767',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/LED%20LIGHTS/20394-WhatsApp-Image-2022-12-01-at-12.50.46-PM.jpeg?updatedAt=1767712040753',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/LED%20LIGHTS/20394-WhatsApp-Image-2022-11-17-at-2.58.11-PM.jpeg?updatedAt=1767712040681',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/LED%20LIGHTS/20394-WhatsApp-Image-2022-12-01-at-12.42.58-PM-1.jpeg?updatedAt=1767712040684',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/LED%20LIGHTS/20394-WhatsApp-Image-2022-11-17-at-2.58.11-PM%20(1).jpeg?updatedAt=1767712040619',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/LED%20LIGHTS/20394-WhatsApp-Image-2022-12-01-at-1.42.50-PM.jpeg?updatedAt=1767712040635',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/LED%20LIGHTS/20394-WhatsApp-Image-2022-11-17-at-2.57.50-PM.jpeg?updatedAt=1767712040516',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/LED%20LIGHTS/20394-WhatsApp-Image-2022-11-17-at-2.57.47-PM.jpeg?updatedAt=1767712039943',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/LED%20LIGHTS/20394-WhatsApp-Image-2022-11-17-at-2.57.59-PM.jpeg?updatedAt=1767712039950'
+            ],
+            'wardrobe': [
+                'https://ik.imagekit.io/sureshinterior/SureshInterior/WARDROBE/20394-WhatsApp-Image-2022-11-17-at-2.57.25-PM.jpeg?updatedAt=1767711542678',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/WARDROBE/20394-WhatsApp-Image-2022-11-17-at-2.57.34-PM-1.jpeg?updatedAt=1767711542657',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/WARDROBE/20394-WhatsApp-Image-2022-11-17-at-2.58.09-PM-1.jpeg?updatedAt=1767711542649',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/WARDROBE/20394-WhatsApp-Image-2022-12-01-at-1.32.37-PM.jpeg?updatedAt=1767711542651',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/WARDROBE/20394-WhatsApp-Image-2022-12-01-at-12.50.43-PM.jpeg?updatedAt=1767711542641',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/WARDROBE/20394-FAN1-135.jpg?updatedAt=1767711542633',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/WARDROBE/20394-WhatsApp-Image-2022-11-17-at-2.57.23-PM.jpeg?updatedAt=1767711542674',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/WARDROBE/20394-WhatsApp-Image-2022-12-01-at-12.50.49-PM.jpeg?updatedAt=1767711542634',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/WARDROBE/20394-FAN1-136.jpg?updatedAt=1767711542626',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/WARDROBE/20394-WhatsApp-Image-2022-12-01-at-12.50.19-PM.jpeg?updatedAt=1767711542380',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/WARDROBE/20394-FAN1-195.jpg?updatedAt=1767711542375',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/WARDROBE/20394-FAN1-30.jpg?updatedAt=1767711542369',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/WARDROBE/20394-FAN1-176.jpg?updatedAt=1767711542386',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/WARDROBE/20394-FAN1-173.jpg?updatedAt=1767711542352',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/WARDROBE/20394-WhatsApp-Image-2022-12-01-at-1.42.39-PM.jpeg?updatedAt=1767711542367',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/WARDROBE/20394-WhatsApp-Image-2022-12-01-at-1.32.34-PM.jpeg?updatedAt=1767711542357',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/WARDROBE/20394-WhatsApp-Image-2022-12-01-at-12.50.25-PM.jpeg?updatedAt=1767711542339',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/WARDROBE/20394-WhatsApp-Image-2022-11-17-at-2.57.07-PM.jpeg?updatedAt=1767711542364',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/WARDROBE/20394-WhatsApp-Image-2022-11-17-at-2.57.31-PM-2.jpeg?updatedAt=1767711542395',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/WARDROBE/20394-FAN1-160.jpg?updatedAt=1767711542317',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/WARDROBE/20394-WhatsApp-Image-2022-11-17-at-2.57.20-PM-1.jpeg?updatedAt=1767711542344',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/WARDROBE/20394-WhatsApp-Image-2022-11-17-at-2.58.06-PM-1.jpeg?updatedAt=1767711542618',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/WARDROBE/20394-WhatsApp-Image-2022-11-17-at-2.57.36-PM.jpeg?updatedAt=1767711542609',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/WARDROBE/20394-WhatsApp-Image-2022-12-01-at-1.42.44-PM.jpeg?updatedAt=1767711542668',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/WARDROBE/20394-WhatsApp-Image-2022-11-17-at-2.57.33-PM.jpeg?updatedAt=1767711542333',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/WARDROBE/20394-WhatsApp-Image-2022-12-01-at-12.50.53-PM%20(1).jpeg?updatedAt=1767711542615',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/WARDROBE/20394-WhatsApp-Image-2022-12-01-at-12.42.54-PM.jpeg?updatedAt=1767711542343',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/WARDROBE/20394-FAN1-184.jpg?updatedAt=1767711542606',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/WARDROBE/20394-FAN1-131.jpg?updatedAt=1767711542599',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/WARDROBE/20394-WhatsApp-Image-2022-11-17-at-2.48.49-PM.jpeg?updatedAt=1767711542586',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/WARDROBE/20394-WhatsApp-Image-2022-12-01-at-1.42.56-PM-1.jpeg?updatedAt=1767711542432',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/WARDROBE/20394-FAN1-157.jpg?updatedAt=1767711542439',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/WARDROBE/20394-FAN1-107.jpg?updatedAt=1767711542296',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/WARDROBE/20394-WhatsApp-Image-2022-12-01-at-12.50.51-PM.jpeg?updatedAt=1767711542190',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/WARDROBE/20394-WhatsApp-Image-2022-11-17-at-2.46.21-PM.jpeg?updatedAt=1767711542291',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/WARDROBE/20394-WhatsApp-Image-2022-11-17-at-2.57.57-PM.jpeg?updatedAt=1767711542184',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/WARDROBE/20394-WhatsApp-Image-2022-12-01-at-1.42.46-PM.jpeg?updatedAt=1767711542307',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/WARDROBE/20394-FAN1-14.jpg?updatedAt=1767711542254',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/WARDROBE/20394-FAN1-26.jpg?updatedAt=1767711542578',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/WARDROBE/20394-WhatsApp-Image-2022-11-17-at-2.57.25-PM-2.jpeg?updatedAt=1767711542174',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/WARDROBE/20394-WhatsApp-Image-2022-12-01-at-12.50.53-PM.jpeg?updatedAt=1767711542399',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/WARDROBE/20394-FAN1-22.jpg?updatedAt=1767711542391',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/WARDROBE/20394-WhatsApp-Image-2022-11-17-at-2.57.36-PM-1.jpeg?updatedAt=1767711542382',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/WARDROBE/20394-FAN1-142.jpg?updatedAt=1767711542374',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/WARDROBE/20394-FAN1-42.jpg?updatedAt=1767711542301',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/WARDROBE/20394-FAN1-116.jpg?updatedAt=1767711542170',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/WARDROBE/20394-WhatsApp-Image-2022-11-17-at-2.49.36-PM.jpeg?updatedAt=1767711542285',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/WARDROBE/20394-FAN1-12.jpg?updatedAt=1767711542159',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/WARDROBE/20394-WhatsApp-Image-2022-11-17-at-2.57.45-PM-1.jpeg?updatedAt=1767711542362',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/WARDROBE/20394-FAN1-15.jpg?updatedAt=1767711542410',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/WARDROBE/20394-WhatsApp-Image-2022-12-01-at-1.42.40-PM.jpeg?updatedAt=1767711542244',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/WARDROBE/20394-FAN1-25.jpg?updatedAt=1767711542155',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/WARDROBE/20394-WhatsApp-Image-2022-12-01-at-1.42.59-PM.jpeg?updatedAt=1767711542151',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/WARDROBE/20394-FAN1-23.jpg?updatedAt=1767711542357',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/WARDROBE/20394-FAN1-189.jpg?updatedAt=1767711542281',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/WARDROBE/20394-WhatsApp-Image-2022-11-17-at-2.57.18-PM.jpeg?updatedAt=1767711542229',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/WARDROBE/20394-WhatsApp-Image-2022-11-17-at-2.57.24-PM-1.jpeg?updatedAt=1767711542139',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/WARDROBE/20394-FAN1-4.jpg?updatedAt=1767711542114',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/WARDROBE/20394-WhatsApp-Image-2022-11-17-at-2.57.28-PM-1.jpeg?updatedAt=1767711542507',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/WARDROBE/20394-WhatsApp-Image-2022-11-17-at-2.43.40-PM.jpeg?updatedAt=1767711542258',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/WARDROBE/20394-FAN1-20.jpg?updatedAt=1767711542351',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/WARDROBE/20394-WhatsApp-Image-2022-11-17-at-2.57.39-PM-1.jpeg?updatedAt=1767711542079',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/WARDROBE/20394-FAN1-2.jpg?updatedAt=1767711542251',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/WARDROBE/20394-WhatsApp-Image-2022-11-17-at-2.49.32-PM.jpeg?updatedAt=1767711542276',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/WARDROBE/20394-FAN1-186.jpg?updatedAt=1767711542267',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/WARDROBE/20394-FAN1-9.jpg?updatedAt=1767711542275',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/WARDROBE/20394-FAN1-201.jpg?updatedAt=1767711542090',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/WARDROBE/20394-WhatsApp-Image-2022-11-17-at-2.51.53-PM.jpeg?updatedAt=1767711542237',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/WARDROBE/20394-FAN1-36.jpg?updatedAt=1767711542244',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/WARDROBE/20394-FAN1-162.jpg?updatedAt=1767711542345',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/WARDROBE/20394-FAN1-101.jpg?updatedAt=1767711542205',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/WARDROBE/20394-WhatsApp-Image-2022-11-17-at-2.57.17-PM.jpeg?updatedAt=1767711542110',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/WARDROBE/20394-FAN1-16%20(1).jpg?updatedAt=1767711542082',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/WARDROBE/20394-FAN1-180.jpg?updatedAt=1767711542037',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/WARDROBE/20394-WhatsApp-Image-2022-11-17-at-2.48.53-PM.jpeg?updatedAt=1767711542215',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/WARDROBE/20394-WhatsApp-Image-2022-11-17-at-2.57.21-PM.jpeg?updatedAt=1767711542033',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/WARDROBE/20394-FAN1-188.jpg?updatedAt=1767711542010',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/WARDROBE/20394-WhatsApp-Image-2022-11-17-at-2.49.30-PM.jpeg?updatedAt=1767711542476',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/WARDROBE/20394-WhatsApp-Image-2022-11-17-at-2.57.56-PM-1.jpeg?updatedAt=1767711542110',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/WARDROBE/20394-WhatsApp-Image-2022-11-17-at-2.48.46-PM.jpeg?updatedAt=1767711542222',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/WARDROBE/20394-WhatsApp-Image-2022-11-17-at-2.57.18-PM-1.jpeg?updatedAt=1767711542168',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/WARDROBE/20394-FAN1-43.jpg?updatedAt=1767711542163',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/WARDROBE/20394-FAN1-13.jpg?updatedAt=1767711542524',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/WARDROBE/20394-FAN1-41.jpg?updatedAt=1767711542212',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/WARDROBE/20394-FAN1-16.jpg?updatedAt=1767711542516',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/WARDROBE/20394-FAN1-11.jpg?updatedAt=1767711542173',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/WARDROBE/20394-FAN1-161.jpg?updatedAt=1767711541966',
+            ],
+            'sanitary': [
+                'https://ik.imagekit.io/sureshinterior/SureshInterior/SANITARY%20ROOM/20394-WhatsApp-Image-2022-12-01-at-12.50.23-PM.jpeg?updatedAt=1767712380838',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/SANITARY%20ROOM/20394-WhatsApp-Image-2022-12-01-at-12.50.23-PM-1.jpeg?updatedAt=1767712380793',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/SANITARY%20ROOM/20394-WhatsApp-Image-2022-12-01-at-12.50.20-PM-1.jpeg?updatedAt=1767712380748',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/SANITARY%20ROOM/20394-FAN1-185.jpg?updatedAt=1767712380737',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/SANITARY%20ROOM/20394-WhatsApp-Image-2022-12-01-at-1.42.47-PM.jpeg?updatedAt=1767712380714',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/SANITARY%20ROOM/20394-FAN1-90.jpg?updatedAt=1767712380736',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/SANITARY%20ROOM/20394-FAN1-110.jpg?updatedAt=1767712380426',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/SANITARY%20ROOM/20394-FAN1-174.jpg?updatedAt=1767712380336'
+            ],
+            'wall-design': [
+              'https://ik.imagekit.io/sureshinterior/SureshInterior/WALL%20DESIGNING/20394-FAN1-47.jpg?updatedAt=1767712409874',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/WALL%20DESIGNING/20394-FAN1-156.jpg?updatedAt=1767712409843',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/WALL%20DESIGNING/20394-FAN1-35.jpg?updatedAt=1767712409879',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/WALL%20DESIGNING/20394-FAN1-150.jpg?updatedAt=1767712409821',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/WALL%20DESIGNING/20394-FAN1-27.jpg?updatedAt=1767712409782',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/WALL%20DESIGNING/20394-FAN1-46.jpg?updatedAt=1767712409833',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/WALL%20DESIGNING/20394-FAN1-50.jpg?updatedAt=1767712409807',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/WALL%20DESIGNING/20394-FAN1-45.jpg?updatedAt=1767712409786',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/WALL%20DESIGNING/20394-FAN1-167.jpg?updatedAt=1767712409846',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/WALL%20DESIGNING/20394-FAN1-32.jpg?updatedAt=1767712409857',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/WALL%20DESIGNING/20394-FAN1-17.jpg?updatedAt=1767712409770',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/WALL%20DESIGNING/20394-FAN1-51.jpg?updatedAt=1767712409776',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/WALL%20DESIGNING/20394-FAN1-199.jpg?updatedAt=1767712409774',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/WALL%20DESIGNING/20394-FAN1-24.jpg?updatedAt=1767712409770',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/WALL%20DESIGNING/20394-FAN1-21.jpg?updatedAt=1767712409731',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/WALL%20DESIGNING/20394-FAN1-171.jpg?updatedAt=1767712409700',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/WALL%20DESIGNING/20394-FAN1-40.jpg?updatedAt=1767712409657',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/WALL%20DESIGNING/20394-FAN1-159.jpg?updatedAt=1767712409661',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/WALL%20DESIGNING/20394-FAN1-48.jpg?updatedAt=1767712409613',
+'https://ik.imagekit.io/sureshinterior/SureshInterior/WALL%20DESIGNING/20394-FAN1-113.jpg?updatedAt=1767712409112'
+            ],
+            'elevation': [
+                'https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80'
+            ]
+        };
+
+        // Combine all images into one array with proper categorization
+        let allGalleryItems = [];
+
+        // Build the combined gallery items array
+        function buildGalleryItems() {
+            allGalleryItems = [];
+            let itemId = 1;
+            
+            for (const [category, urls] of Object.entries(categorizedImages)) {
+                urls.forEach(url => {
+                    allGalleryItems.push({
+                        id: itemId++,
+                        category: category,
+                        title: generateTitle(category),
+                        description: generateDescription(category),
+                        image: url
+                    });
+                });
+            }
+            return allGalleryItems;
+        }
+
+        // Generate titles based on category
+        function generateTitle(category) {
+            const titles = {
+                'kitchen': 'Modern Kitchen Design',
+                'bedroom': 'Luxury Bedroom Design',
+                'interior': 'Interior Design Concept',
+                'false-ceiling': 'False Ceiling Design',
+                'commercial': 'Commercial Space Design',
+                'living-room': 'Living Room Design',
+                'tv-unit': 'TV Unit Design',
+                'pooja': 'Pooja Room Design',
+                'led-lights': 'LED Lighting Design',
+                'wardrobe': 'Wardrobe Design',
+                'sanitary': 'Sanitary Room Design',
+                'wall-design': 'Wall Design Concept',
+                'elevation': 'Building Elevation Design'
+            };
+            return titles[category] || 'Interior Design';
+        }
+
+        // Generate description based on category
+        function generateDescription(category) {
+            const descriptions = {
+                'kitchen': 'Modern kitchen design with premium finishes and smart storage solutions',
+                'bedroom': 'Luxurious bedroom design creating a peaceful retreat',
+                'interior': 'Complete interior design solution for modern homes',
+                'false-ceiling': 'Creative false ceiling designs with LED lighting integration',
+                'commercial': 'Professional commercial space design for businesses',
+                'living-room': 'Contemporary living room design for family gatherings',
+                'tv-unit': 'Custom TV unit design with storage solutions',
+                'pooja': 'Traditional pooja room design with modern elements',
+                'led-lights': 'LED lighting design creating beautiful ambiance',
+                'wardrobe': 'Custom wardrobe design with optimal storage',
+                'sanitary': 'Sanitary room design with modern fixtures',
+                'wall-design': 'Creative wall design and painting concepts',
+                'elevation': 'Building elevation design for modern architecture'
+            };
+            return descriptions[category] || 'Premium interior design solution';
+        }
+
+        // Gallery Categories (using your requested names)
+        const galleryCategories = [
+            { id: 'all', name: 'All Designs', icon: 'fas fa-th-large' },
+            { id: 'kitchen', name: 'Kitchen', icon: 'fas fa-utensils' },
+            { id: 'bedroom', name: 'Bedroom', icon: 'fas fa-bed' },
+            { id: 'interior', name: 'Interior', icon: 'fas fa-couch' },
+            { id: 'false-ceiling', name: 'False Ceiling', icon: 'fas fa-layer-group' },
+            { id: 'commercial', name: 'Commercial', icon: 'fas fa-building' },
+            { id: 'living-room', name: 'Living Room', icon: 'fas fa-tv' },
+            { id: 'tv-unit', name: 'TV Unit', icon: 'fas fa-tv' },
+            { id: 'pooja', name: 'Pooja', icon: 'fas fa-pray' },
+            { id: 'led-lights', name: 'LED Lights', icon: 'fas fa-lightbulb' },
+            { id: 'wardrobe', name: 'Wardrobe', icon: 'fas fa-archive' },
+            { id: 'sanitary', name: 'Sanitary Room', icon: 'fas fa-toilet' },
+            { id: 'wall-design', name: 'Wall Designing', icon: 'fas fa-paint-roller' },
+            { id: 'elevation', name: 'Elevation', icon: 'fas fa-building' }
+        ];
+
+        // Services Data
+        const services = [
+            { name: 'Kitchen Design', icon: 'fas fa-utensils' },
+            { name: 'Bedroom Design', icon: 'fas fa-bed' },
+            { name: 'False Ceiling', icon: 'fas fa-layer-group' },
+            { name: 'Commercial Design', icon: 'fas fa-building' },
+            { name: 'TV Unit Design', icon: 'fas fa-tv' },
+            { name: 'Pooja Room', icon: 'fas fa-pray' },
+            { name: 'LED Lighting', icon: 'fas fa-lightbulb' },
+            { name: 'Wardrobe Design', icon: 'fas fa-archive' },
+            { name: 'Sanitary Room', icon: 'fas fa-toilet' },
+            { name: 'Wall Designing', icon: 'fas fa-paint-roller' },
+            { name: 'Elevation Design', icon: 'fas fa-building' },
+            { name: 'Interior Design', icon: 'fas fa-couch' }
+        ];
+
+        // State
+        let currentCategory = 'all';
+        let currentViewerIndex = 0;
+        let filteredItems = [];
+        let startX = 0;
+        let endX = 0;
+        const loadingSpinner = document.getElementById('loadingSpinner');
+
+        // Show loading spinner
+        function showLoading() {
+            loadingSpinner.style.display = 'block';
+        }
+
+        // Hide loading spinner
+        function hideLoading() {
+            loadingSpinner.style.display = 'none';
+        }
+
+        // Render Category Tabs
+        function renderCategoryTabs() {
+            const container = document.getElementById('tabsScroll');
+            container.innerHTML = '';
+            
+            galleryCategories.forEach(category => {
+                const tab = document.createElement('button');
+                tab.className = `category-tab ${category.id === 'all' ? 'active' : ''}`;
+                tab.dataset.category = category.id;
+                tab.innerHTML = `
+                    <i class="${category.icon}"></i>
+                    <span>${category.name}</span>
+                `;
+                
+                tab.addEventListener('click', function() {
+                    showLoading();
+                    setTimeout(() => {
+                        document.querySelectorAll('.category-tab').forEach(t => t.classList.remove('active'));
+                        this.classList.add('active');
+                        this.scrollIntoView({ behavior: 'smooth', inline: 'center' });
+                        currentCategory = this.dataset.category;
+                        renderGallery();
+                        hideLoading();
+                    }, 300);
+                });
+                
+                container.appendChild(tab);
+            });
+        }
+
+        // Render Gallery
+        function renderGallery() {
+            const container = document.getElementById('galleryGrid');
+            container.innerHTML = '';
+            
+            filteredItems = currentCategory === 'all' 
+                ? allGalleryItems 
+                : allGalleryItems.filter(item => item.category === currentCategory);
+            
+            if (filteredItems.length === 0) {
+                container.innerHTML = `
+                    <div style="grid-column: 1/-1; text-align: center; padding: 40px; color: var(--gray);">
+                        <i class="fas fa-images" style="font-size: 3rem; margin-bottom: 20px; opacity: 0.5;"></i>
+                        <h3>No images found</h3>
+                        <p>Images for ${galleryCategories.find(c => c.id === currentCategory)?.name || currentCategory} will be added soon</p>
+                    </div>
+                `;
+                return;
+            }
+            
+            filteredItems.forEach((item, index) => {
+                const element = document.createElement('div');
+                element.className = 'gallery-item';
+                element.dataset.index = index;
+                element.innerHTML = `
+                    <img src="${item.image}" alt="${item.title}" loading="lazy" onerror="this.src='https://via.placeholder.com/300x300/cccccc/666666?text=Design+Image'">
+                    <div class="item-overlay">
+                        <span class="item-category">${item.category.toUpperCase().replace('-', ' ')}</span>
+                        <h4>${item.title}</h4>
+                    </div>
+                `;
+                
+                element.addEventListener('click', () => openViewer(index));
+                container.appendChild(element);
+            });
+        }
+
+        // Render Services
+        function renderServices() {
+            const container = document.getElementById('servicesGrid');
+            container.innerHTML = '';
+            
+            services.forEach(service => {
+                const element = document.createElement('div');
+                element.className = 'service-box';
+                element.innerHTML = `
+                    <div class="service-icon">
+                        <i class="${service.icon}"></i>
+                    </div>
+                    <h3>${service.name}</h3>
+                `;
+                container.appendChild(element);
+            });
+        }
+
+        // Mobile Viewer Functions
+        const viewer = document.getElementById('mobileViewer');
+        const viewerSlides = document.getElementById('viewerSlides');
+        const viewerCounter = document.getElementById('viewerCounter');
+        const viewerCategory = document.getElementById('viewerCategory');
+        const viewerTitle = document.getElementById('viewerTitle');
+        const viewerDesc = document.getElementById('viewerDesc');
+        const viewerNav = document.getElementById('viewerNav');
+        const viewerClose = document.getElementById('viewerClose');
+        const swipeHint = document.getElementById('swipeHint');
+
+        function openViewer(startIndex) {
+            currentViewerIndex = startIndex;
+            updateViewer();
+            viewer.classList.add('active');
+            document.body.style.overflow = 'hidden';
+            
+            if (!localStorage.getItem('swipeHintShown')) {
+                setTimeout(() => {
+                    swipeHint.style.display = 'flex';
+                    localStorage.setItem('swipeHintShown', 'true');
+                }, 1000);
+            }
+        }
+
+        function closeViewer() {
+            viewer.classList.remove('active');
+            document.body.style.overflow = 'auto';
+            swipeHint.style.display = 'none';
+        }
+
+        function updateViewer() {
+            const item = filteredItems[currentViewerIndex];
+            
+            viewerSlides.innerHTML = '';
+            filteredItems.forEach((item, index) => {
+                const slide = document.createElement('div');
+                slide.className = 'viewer-slide';
+                slide.innerHTML = `<img src="${item.image}" alt="${item.title}" class="viewer-image" onerror="this.src='https://via.placeholder.com/800x600/cccccc/666666?text=Image+Not+Available'">`;
+                viewerSlides.appendChild(slide);
+            });
+            
+            viewerSlides.style.transform = `translateX(-${currentViewerIndex * 100}%)`;
+            viewerCounter.textContent = `${currentViewerIndex + 1} / ${filteredItems.length}`;
+            viewerCategory.textContent = item.category.toUpperCase().replace('-', ' ');
+            viewerTitle.textContent = item.title;
+            viewerDesc.textContent = item.description;
+            
+            viewerNav.innerHTML = '';
+            filteredItems.forEach((_, index) => {
+                const dot = document.createElement('button');
+                dot.className = `nav-dot ${index === currentViewerIndex ? 'active' : ''}`;
+                dot.addEventListener('click', () => goToSlide(index));
+                viewerNav.appendChild(dot);
+            });
+        }
+
+        function nextSlide() {
+            if (currentViewerIndex < filteredItems.length - 1) {
+                currentViewerIndex++;
+                updateViewer();
+            }
+        }
+
+        function prevSlide() {
+            if (currentViewerIndex > 0) {
+                currentViewerIndex--;
+                updateViewer();
+            }
+        }
+
+        function goToSlide(index) {
+            currentViewerIndex = index;
+            updateViewer();
+        }
+
+        // Touch Events for Swiping
+        viewerSlides.addEventListener('touchstart', (e) => {
+            startX = e.touches[0].clientX;
+        });
+
+        viewerSlides.addEventListener('touchmove', (e) => {
+            endX = e.touches[0].clientX;
+        });
+
+        viewerSlides.addEventListener('touchend', () => {
+            const diff = startX - endX;
+            const threshold = 50;
+            
+            if (Math.abs(diff) > threshold) {
+                if (diff > 0) {
+                    nextSlide();
+                } else {
+                    prevSlide();
+                }
+            }
+        });
+
+        // Keyboard Navigation
+        document.addEventListener('keydown', (e) => {
+            if (viewer.classList.contains('active')) {
+                if (e.key === 'ArrowRight') nextSlide();
+                if (e.key === 'ArrowLeft') prevSlide();
+                if (e.key === 'Escape') closeViewer();
+            }
+        });
+
+        // Event Listeners
+        viewerClose.addEventListener('click', closeViewer);
+
+        // Contact Form
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            const name = this.querySelector('input[type="text"]').value;
+            const phone = this.querySelector('input[type="tel"]').value;
+            
+            alert(`Thank you ${name}! We'll call you at ${phone} soon.`);
+            this.reset();
+        });
+
+        // Smooth Scrolling for Mobile Navigation
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                if (this.getAttribute('href') === '#') return;
+                
+                e.preventDefault();
+                const targetId = this.getAttribute('href');
+                const target = document.querySelector(targetId);
+                
+                if (target) {
+                    window.scrollTo({
+                        top: target.offsetTop - 70,
+                        behavior: 'smooth'
+                    });
+                    
+                    document.querySelectorAll('.nav-item').forEach(item => {
+                        item.classList.remove('active');
+                    });
+                    this.classList.add('active');
+                    
+                    mobileNav.classList.remove('active');
+                    hamburgerBtn.innerHTML = '<i class="fas fa-bars"></i>';
+                }
+            });
+        });
+
+        // Active Section Detection for Bottom Nav
+        window.addEventListener('scroll', () => {
+            const sections = document.querySelectorAll('section');
+            const navItems = document.querySelectorAll('.nav-item');
+            
+            let current = '';
+            sections.forEach(section => {
+                const sectionTop = section.offsetTop;
+                const sectionHeight = section.clientHeight;
+                if (scrollY >= (sectionTop - 100)) {
+                    current = section.getAttribute('id');
+                }
+            });
+            
+            navItems.forEach(item => {
+                item.classList.remove('active');
+                if (item.getAttribute('href') === `#${current}`) {
+                    item.classList.add('active');
+                }
+            });
+        });
+
+        // Initialize
+        window.addEventListener('DOMContentLoaded', () => {
+            showLoading();
+            setTimeout(() => {
+                // Build gallery items from categorized images
+                allGalleryItems = buildGalleryItems();
+                
+                // Render UI components
+                renderCategoryTabs();
+                renderGallery();
+                renderServices();
+                hideLoading();
+
+                const activeTab = document.querySelector('.category-tab.active');
+                if (activeTab) {
+                    activeTab.scrollIntoView({ inline: 'center', behavior: 'smooth' });
+                }
+            }, 500);
+        });
+
+        // Close viewer when clicking on overlay
+        viewer.addEventListener('click', (e) => {
+            if (e.target === viewer) {
+                closeViewer();
+            }
+        });
+    </script>
+</body>
+</html>
